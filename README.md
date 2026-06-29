@@ -25,9 +25,9 @@ graph TD
     F --> G(Ranker & Reasoning Engine)
     G --> H[submission.csv<br>Top 100 Ranked Candidates]
     
-    classDef default fill:#f9f9f9,stroke:#333,stroke-width:2px;
-    classDef data fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
-    classDef config fill:#fff3e0,stroke:#f57c00,stroke-width:2px;
+    classDef default fill:#2D3748,color:#fff,stroke:#4A5568,stroke-width:2px;
+    classDef data fill:#2A4365,color:#fff,stroke:#63B3ED,stroke-width:2px;
+    classDef config fill:#7B341E,color:#fff,stroke:#F6AD55,stroke-width:2px;
     
     class A,JD,H data;
     class config config;
