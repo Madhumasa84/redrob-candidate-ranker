@@ -1,0 +1,49 @@
+# Redrob Hackathon — Submission Metadata
+# Fill in your team details below.
+
+team_name: "your-team-name-here"
+
+primary_contact:
+  name: "Full Name"
+  email: "primary@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Member 1 Full Name"
+    email: "member1@example.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/Madhumasa84/redrob-candidate-ranker"
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Local PC"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "Windows"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Gemini"
+  - "Cursor"
+
+ai_usage_summary: |
+  Used Gemini for coding, debugging, applying requested patches, and structural reviews.
+
+methodology_summary: |
+  Two-stage candidate discovery pipeline: fast heuristic filtering based on critical skills
+  and career history, followed by semantic similarity scoring using SentenceTransformers
+  (all-MiniLM-L6-v2) on repeated role/company descriptions. Explicit disqualifiers, title role alignment,
+  and behavioral signals are checked to penalize non-ML and research backgrounds.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
